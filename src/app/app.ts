@@ -1,9 +1,10 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { BookCheckComponent } from './book-check/book-check';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  standalone: true,
+  imports: [BookCheckComponent],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
